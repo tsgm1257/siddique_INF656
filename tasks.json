@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Read Node.js basics",
+    "description": "Go through an article about what Node.js is and why it is used",
+    "completed": false
+  },
+  {
+    "title": "Practice fs module",
+    "description": "Write a small program that reads and writes to a file",
+    "completed": false
+  },
+  {
+    "title": "Understand async/await",
+    "description": "Learn how asynchronous code works in Node.js",
+    "completed": true
+  },
+  {
+    "title": "Build simple CLI app",
+    "description": "Create a small app that takes user input from the terminal",
+    "completed": false
+  },
+  {
+    "title": "Review error handling",
+    "description": "Look at try...catch examples and how to handle errors",
+    "completed": true
+  },
+  {
+    "title": "Test the app",
+    "description": "Test the simple task manager",
+    "completed": true
+  }
+]
